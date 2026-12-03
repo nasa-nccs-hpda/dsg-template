@@ -13,6 +13,14 @@ changes. Write “None” if there are none. Link relevant acceptance criteria/i
 
 ## Provenance
 
-Link the provenance record (`docs/provenance-records/...`) for significant or
-scientific AI-assisted changes, per [`docs/provenance.md`](../docs/provenance.md).
-Write “Not applicable” for routine changes.
+- AI involvement: None / AI-assisted / Agent-led / Unknown
+
+- Agent and model (if applicable and known):
+
+- Documentation level: Routine / Significant / Scientific
+
+- Provenance record (required for significant or scientific AI-assisted changes):
+
+For routine changes, the change description and verification sections above, together with the AI attribution, are sufficient. No separate provenance record is required.
+
+See docs/provenance.md for guidance. Mark unavailable information explicitly rather than guessing.
