@@ -87,6 +87,7 @@ environment detail. `Unresolved` if not captured.
 | Outstanding concerns | Unresolved |
 
 ## Scientific and Numerical Validation
+
 Complete this section when the change affects scientific results, numerical algorithms, or reproducibility.
 - Reference implementation and version:
 
@@ -126,6 +127,7 @@ whether it needs to be archived.
 
 Mark this section as `Not applicable` if all essential evidence is already
 retained in the repository.
+
 ## Known limitations and follow-ups
 
 List anything left incomplete, unverified, or deferred, with an owner where
