@@ -68,8 +68,9 @@ corrected, rejected, or overrode agent output. Mark each as `(verified)` or
 | --- | --- | --- | --- |
 | Unresolved | Unresolved | Unresolved | Unresolved |
 
-State what could not be checked and why. Do not report a check as passing
-without having run it.
+State what could not be checked and why. Support reported results with
+direct evidence and distinguish current verification from historical
+verification. Mark checks that were not performed explicitly.
 
 ## Runtime environment
 
