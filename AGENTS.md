@@ -30,8 +30,10 @@ Routine implementation changes do not require running every workflow.
   logs, screenshots, commits, and container layers. Use synthetic test data.
 - Document changed configuration names in `.env.example`; it contains no real values.
 - Update the deployment or handoff record when operational behavior changes.
-- For significant or scientific AI-assisted work, add a provenance record
-  per `docs/provenance.md`; routine changes only need a clear commit/PR description.
+- For routine AI-assisted changes, include minimum provenance information
+  in the commit message or PR description, following `docs/provenance.md`.
+  For significant or scientific AI-assisted work, create or update a
+  dedicated provenance record using the `dsg-provenance` skill.
 
 ## Delivery boundaries
 
