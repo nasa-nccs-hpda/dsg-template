@@ -44,7 +44,11 @@ outcome, and anything explicitly out of scope.
 | Field | Value |
 | --- | --- |
 | Agent tool / framework | Unresolved |
+| Agent tool version | Unresolved |
 | Model / model family | Unresolved |
+| Model provider or endpoint | Unresolved |
+| Relevant model settings | Unresolved |
+| Tools and skills used | Unresolved |
 | Repository skills or instructions used | Unresolved |
 | Human instruction (paraphrased) | Unresolved |
 | External context supplied (docs, issues, prior art) | Unresolved |
