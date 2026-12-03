@@ -101,20 +101,21 @@ Both are fabricated for demonstration and are clearly labeled as such.
 
 ## Security, confidentiality, and retention
 
-- Never record credentials, access tokens, real customer data, or other
-  secrets in a provenance record, prompt summary, or linked issue. This
-  follows the same rule already stated in [`AGENTS.md`](../AGENTS.md) and
-  [`CONTRIBUTING.md`](../CONTRIBUTING.md).
-- Treat full agent session transcripts as potentially sensitive (they may
-  include pasted internal content); if a platform retains them, note where
-  access-controlled transcripts live rather than copying their contents here.
-- Provenance records live in the repository and are visible to anyone with
-  repository access; write them accordingly. Link to an access-controlled
-  system for anything more sensitive, the same way [`docs/handoff.md`](handoff.md)
-  handles secret locations.
-- Retain provenance records for at least as long as the code they describe
-  is in use; they are part of the maintainability of the deliverable, not a
-  temporary development artifact.
+- Never record credentials, access tokens, real customer data, or other secrets in a provenance record, prompt summary, or linked issue. Follow the same rules stated in AGENTS.md and CONTRIBUTING.md.
+
+- Treat full agent session transcripts as potentially sensitive. If retained, reference their approved, access-controlled storage location rather than copying their contents into the repository.
+
+- Provenance records live in the repository and are visible to anyone with repository access. Link to an approved access-controlled system for sensitive information.
+
+- Prefer durable, versioned references, such as Git commit hashes, released artifacts, container image digests, and versioned datasets.
+
+- Do not rely solely on temporary storage, expiring CI artifacts, personal workspaces, or vendor-specific agent session history. Preserve essential verification summaries and supporting evidence in the repository or an approved long-term archive.
+
+- For externally stored evidence, record its location, version or identifier, responsible owner, and access requirements where applicable.
+
+- Retain provenance records and essential supporting evidence for as long as they are needed to maintain, verify, or reproduce the software, subject to applicable organizational records-management, security, licensing, and data-retention requirements.
+
+This guidance does not establish or override formal organizational retention policies.
 
 ## Where records live
 
