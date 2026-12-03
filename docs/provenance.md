@@ -91,7 +91,7 @@ commit.
 
 | Level | Examples | Expectation |
 | --- | --- | --- |
-| Routine | Typo fixes, dependency bumps, small bug fixes, adding a test | Clear commit message and PR description are sufficient. No separate provenance record. |
+| Routine | Typo fixes, dependency bumps, small bug fixes, adding a test | Include minimum provenance information in the commit message or PR description. No separate provenance record is required. |
 | Significant | New features, API/behavior changes, refactors touching multiple files, anything a receiving maintainer would need to understand months later | Fill [the provenance record template](provenance-record.md); link it from the PR. |
 | Scientific / reproducibility-sensitive | Modernizing or reimplementing legacy analytical/scientific code, numerical algorithm changes, anything where correctness depends on matching prior behavior or published results | Fill the template in full, including environment and verification detail sufficient for independent reproduction; explicitly flag any result that is unverified, approximate, or could not be compared against a reference implementation. |
 
