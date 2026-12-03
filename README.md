@@ -83,6 +83,9 @@ Other agents can read the linked `SKILL.md` files directly if they do not discov
 - [dsg-handoff](.agents/skills/dsg-handoff/SKILL.md): make the result maintainable by the receiving team.
 - [dsg-provenance](.agents/skills/dsg-provenance/SKILL.md): capture or reconstruct provenance for AI-assisted work.
 
+For minimum provenance requirements and documentation levels, see
+[Agentic development provenance](docs/provenance.md).
+
 Give the agent the client outcome and ownership information you already know:
 
 ```text
