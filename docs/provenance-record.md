@@ -110,6 +110,21 @@ Complete this section when the change affects scientific results, numerical algo
 - Independent reproduction status:
 
 - Known scientific or numerical limitations:
+
+## Supporting evidence and retention
+
+For significant evidence stored outside the repository, record its durable
+location and the information needed by a future maintainer to retrieve it.
+
+| Evidence   | Location / version / identifier | Owner / access requirements |
+| ---------- | ------------------------------- | --------------------------- |
+| Unresolved | Unresolved                      | Unresolved                  |
+
+Identify any evidence stored in temporary or expiring locations and note
+whether it needs to be archived.
+
+Mark this section as `Not applicable` if all essential evidence is already
+retained in the repository.
 ## Known limitations and follow-ups
 
 List anything left incomplete, unverified, or deferred, with an owner where
