@@ -10,10 +10,13 @@ Read `docs/provenance.md` for the guidance this skill implements and
 if an illustration of the expected level of detail is useful.
 
 Determine the documentation level from `docs/provenance.md` before writing
-anything: routine work needs only a clear commit message and PR description,
-not a separate record. Only fill a provenance record for significant or
-scientific/reproducibility-sensitive work. Do not create a record just
-because this skill was invoked.
+anything. For routine AI-assisted work, retain minimum provenance information
+in the commit message or PR description, including AI attribution and
+verification results. A separate record is not required.
+
+Create or update a dedicated provenance record for significant or
+scientific/reproducibility-sensitive AI-assisted work. Do not create a
+record just because this skill was invoked.
 
 ## Continuous collection
 
