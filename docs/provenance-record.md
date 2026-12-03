@@ -28,11 +28,16 @@ outcome, and anything explicitly out of scope.
 
 | Item | Link / identifier |
 | --- | --- |
-| Commit(s) | Unresolved |
+| Original/upstream repository | Unresolved |
 | Branch | Unresolved |
-| Pull request | Unresolved |
+| Original version or commit(s) | Unresolved |
+| Starting commit | Unresolved |
+| Output commit(s) or PR | Unresolved |
+| Original modules or algorithms | Not applicable / reference |
+| Generated or translated modules | Not applicable / reference |
 | Related issue(s) | Unresolved |
 | Source files changed | Unresolved |
+| External code and licensing | Unresolved |
 
 ## Agent and context
 
