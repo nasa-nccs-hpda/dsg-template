@@ -56,11 +56,16 @@ record, reconstruct from available evidence rather than from memory of
 
 ## Verified vs. reconstructed vs. unavailable
 
-Every factual claim in a provenance record must be labeled:
+Identify the evidence supporting significant factual claims using the
+following classifications. Related claims may share an evidence reference:
 
 - **Verified** — Supported by identifiable direct evidence, such as Git history, session metadata, test output, CI results, or an archived artifact. Identify the evidence source and distinguish between checks performed in the current session and checks documented by historical records.
 - **Reconstructed** — Inferred or summarized from indirect or incomplete evidence. State the basis for the reconstruction and any material uncertainty.
 - **Unavailable** — Insufficient evidence exists to establish the information. Record the gap explicitly rather than guessing.
+
+Use `Not performed` for checks that were explicitly not executed,
+`Not applicable` for irrelevant fields, and `Unresolved` for pending
+decisions or actions.
 
 Apply the same distinction to claims about the AI model or agent used: if
 the exact model/version cannot be confirmed (e.g., a hosted platform that
