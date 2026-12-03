@@ -85,6 +85,31 @@ environment detail. `Unresolved` if not captured.
 | Scope of review (full diff / targeted / none yet) | Unresolved |
 | Outstanding concerns | Unresolved |
 
+## Scientific and Numerical Validation
+Complete this section when the change affects scientific results, numerical algorithms, or reproducibility.
+- Reference implementation and version:
+
+- Scientific assumptions and algorithm changes:
+
+- Input datasets, versions, and checksums:
+
+- Experiment configuration:
+
+- Numerical precision and acceptance tolerances:
+
+- Validation metrics:
+
+- Reference and generated results:
+
+- Hardware, compiler, and runtime configuration:
+
+- Performance and scaling measurements, if applicable:
+
+- Location of validation scripts and supporting artifacts:
+
+- Independent reproduction status:
+
+- Known scientific or numerical limitations:
 ## Known limitations and follow-ups
 
 List anything left incomplete, unverified, or deferred, with an owner where
