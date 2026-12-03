@@ -33,3 +33,7 @@ known limitations, open issues with owners, and support-period expectations.
 Leave missing client acceptance and untested operational steps visible. Finish
 with an evidence-based readiness assessment and the specific remaining items
 that prevent the agreed handoff.
+
+Check whether significant AI-assisted work has a provenance record under
+`docs/provenance-records/`; treat a missing record the same as other
+missing evidence, per `.agents/skills/dsg-provenance/SKILL.md`.

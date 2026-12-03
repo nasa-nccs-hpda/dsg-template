@@ -32,3 +32,6 @@ Verify installation and a representative operation from a fresh environment,
 then run relevant tests and artifact builds. Search for old starter names and
 stale links. Report what was customized, evidence of a runnable project, and
 remaining client decisions. Keep incomplete checklist items visibly incomplete.
+
+For a significant stack or scope change, add a provenance record using
+`.agents/skills/dsg-provenance/SKILL.md` instead of only describing it in chat.

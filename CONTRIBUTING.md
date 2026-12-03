@@ -12,6 +12,9 @@ Before submitting a pull request:
 - Test the changed behavior and relevant failure paths with synthetic fixtures.
 - Update configuration, run instructions, and operational records where affected.
 - Describe the user-visible result, verification, and remaining limitations.
+- For significant or scientific AI-assisted changes, add or update a
+  provenance record per [`docs/provenance.md`](docs/provenance.md); routine
+  changes just need a clear PR description.
 - Keep private data, credentials, generated artifacts, and local environments out of Git.
 
 The project maintainer reviews changes before merging. Configure actual reviewers

@@ -29,7 +29,10 @@ Distinguish example behavior from the client's required functionality.
 ## Decisions and dependencies
 
 Record external integrations, approved services, constraints, and reasons for major
-choices. Link to private records for sensitive details.
+choices. Link to private records for sensitive details. For significant or
+scientific AI-assisted work, link the relevant file under
+`docs/provenance-records/` (see [`docs/provenance.md`](provenance.md)) instead
+of repeating its content here.
 
 ## Open questions
 

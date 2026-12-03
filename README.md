@@ -81,6 +81,7 @@ Other agents can read the linked `SKILL.md` files directly if they do not discov
 - [dsg-project-kickoff](.agents/skills/dsg-project-kickoff/SKILL.md): adapt this template to a client's scope and stack.
 - [dsg-deployment](.agents/skills/dsg-deployment/SKILL.md): prepare, verify, and carry out an authorized deployment.
 - [dsg-handoff](.agents/skills/dsg-handoff/SKILL.md): make the result maintainable by the receiving team.
+- [dsg-provenance](.agents/skills/dsg-provenance/SKILL.md): capture or reconstruct provenance for AI-assisted work.
 
 Give the agent the client outcome and ownership information you already know:
 
@@ -107,7 +108,7 @@ tool, mark irrelevant operational sections not applicable with a brief reason.
 | `src/dsg_project/` | Replaceable Python application |
 | `tests/` | Application and CLI tests |
 | `examples/` | Small synthetic fixtures safe to share |
-| `docs/` | Project brief, setup, deployment, and handoff records |
+| `docs/` | Project brief, setup, deployment, handoff, and provenance records |
 | `.agents/skills/`, `AGENTS.md` | Agent workflows and repository instructions |
 | `.github/` | CI, issues, and pull request template |
 
