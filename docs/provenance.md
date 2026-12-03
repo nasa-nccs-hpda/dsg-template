@@ -68,9 +68,10 @@ session ends.
 
 ## Verification, validation, and reproducibility
 
-State what was actually run and what its result was — do not describe a
-check as passing without having run it in this session. For each
-significant change, record:
+State what was actually run and its observed result. Support verification
+claims with direct evidence from the current session or identifiable
+historical records. Distinguish newly executed checks from previously
+recorded results. For each significant change, record:
 
 - Exact commands run (tests, linting, builds) and their outcome.
 - What could not be checked (e.g., no access to a staging environment) and
