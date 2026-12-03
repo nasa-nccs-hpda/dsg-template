@@ -33,3 +33,9 @@ known limitations, open issues with owners, and support-period expectations.
 Leave missing client acceptance and untested operational steps visible. Finish
 with an evidence-based readiness assessment and the specific remaining items
 that prevent the agreed handoff.
+
+Check whether significant or scientific AI-assisted work has provenance
+records under `docs/provenance-records/`. Verify that essential supporting
+evidence is accessible to the receiving maintainer. Document missing
+records, inaccessible evidence, and unresolved retention requirements
+as handoff limitations, following the `dsg-provenance` skill.

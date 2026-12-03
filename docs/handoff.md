@@ -19,6 +19,7 @@ This is not the release status of the DSG template itself.
 | License, notices, and third-party obligations | Unresolved |
 | Known limitations, open issues, and next steps | Unresolved |
 | Support period and responsibility after delivery | Unresolved |
+| Provenance records for significant AI-assisted changes ([`docs/provenance.md`](provenance.md)) | Unresolved |
 
 Link evidence instead of marking unchecked items complete. Record the receiving
 maintainer's walkthrough or reproduction result and the date of acceptance.

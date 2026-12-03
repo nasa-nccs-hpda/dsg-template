@@ -11,6 +11,7 @@ Read the relevant skill when the task calls for its workflow:
 - `.agents/skills/dsg-project-kickoff/SKILL.md` — initialize or adapt a client project.
 - `.agents/skills/dsg-deployment/SKILL.md` — prepare or perform a deployment.
 - `.agents/skills/dsg-handoff/SKILL.md` — prepare delivery and operational handoff.
+- `.agents/skills/dsg-provenance/SKILL.md` — capture or reconstruct provenance for AI-assisted work.
 
 These files are usable directly by agents without automatic skill discovery.
 Routine implementation changes do not require running every workflow.
@@ -29,6 +30,10 @@ Routine implementation changes do not require running every workflow.
   logs, screenshots, commits, and container layers. Use synthetic test data.
 - Document changed configuration names in `.env.example`; it contains no real values.
 - Update the deployment or handoff record when operational behavior changes.
+- For routine AI-assisted changes, include minimum provenance information
+  in the commit message or PR description, following `docs/provenance.md`.
+  For significant or scientific AI-assisted work, create or update a
+  dedicated provenance record using the `dsg-provenance` skill.
 
 ## Delivery boundaries
 

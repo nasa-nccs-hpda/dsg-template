@@ -39,3 +39,8 @@ requires a new decision or exceeds the agreed scope.
 Report local build, staging, and production evidence separately. A successful
 image build is not evidence of a successful deployment. Mark untested recovery
 steps explicitly and carry remaining operational issues into `docs/handoff.md`.
+
+When the release includes significant or scientific AI-assisted changes,
+link the relevant records under `docs/provenance-records/` from the
+deployment runbook. Follow the `dsg-provenance` skill when records need
+to be created or updated.
