@@ -30,6 +30,7 @@ evidence instead of reconstructing it later:
 - Update `docs/provenance-records/<YYYY-MM-DD>-<short-slug>.md` as the task
   progresses rather than only at the end, so an interrupted session still
   leaves a usable partial record.
+- Preserve essential verification evidence using durable, versioned references. Identify temporary or expiring evidence and document any required archival action, following the retention guidance in docs/provenance.md.
 
 ## Retrospective reconstruction
 
