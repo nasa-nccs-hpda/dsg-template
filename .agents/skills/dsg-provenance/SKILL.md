@@ -52,17 +52,9 @@ record, reconstruct from available evidence rather than from memory of
 
 Every factual claim in a provenance record must be labeled:
 
-- **Verified** — backed by direct evidence available right now: a command
-  you ran and its actual output, a commit hash you can show, a file you can
-  open. Use this only when you did the check yourself in this pass.
-- **Reconstructed** — inferred or summarized after the fact from indirect
-  evidence (commit messages, PR discussion, recollection of an earlier part
-  of the same session). Usable, but weaker than verified; say what it is
-  based on.
-- **Unavailable** — state this explicitly when neither applies, instead of
-  guessing, rounding up partial information into a confident claim, or
-  silently omitting the field. An honest "Unavailable" is more useful to a
-  future maintainer than a plausible-sounding guess.
+- **Verified** — Supported by identifiable direct evidence, such as Git history, session metadata, test output, CI results, or an archived artifact. Identify the evidence source and distinguish between checks performed in the current session and checks documented by historical records.
+- **Reconstructed** — Inferred or summarized from indirect or incomplete evidence. State the basis for the reconstruction and any material uncertainty.
+- **Unavailable** — Insufficient evidence exists to establish the information. Record the gap explicitly rather than guessing.
 
 Apply the same distinction to claims about the AI model or agent used: if
 the exact model/version cannot be confirmed (e.g., a hosted platform that
