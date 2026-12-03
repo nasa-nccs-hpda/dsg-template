@@ -30,9 +30,11 @@ evidence instead of reconstructing it later:
   if the session transcript does not.
 - Record verification results immediately after running them, quoting the
   exact command and outcome, not a paraphrase of what you expect it to say.
-- Update `docs/provenance-records/<YYYY-MM-DD>-<short-slug>.md` as the task
-  progresses rather than only at the end, so an interrupted session still
-  leaves a usable partial record.
+- For significant or scientific work, update the record under
+  `docs/provenance-records/` as the task progresses rather than only at
+  the end, so an interrupted session still leaves a usable partial record.
+  For routine work, retain the minimum information in the commit or PR
+  description.
 - Preserve essential verification evidence using durable, versioned references. Identify temporary or expiring evidence and document any required archival action, following the retention guidance in docs/provenance.md.
 
 ## Retrospective reconstruction
