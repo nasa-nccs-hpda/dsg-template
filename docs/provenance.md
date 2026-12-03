@@ -21,20 +21,14 @@ the next developer, not by a specific tool.
 
 ## Minimum information to retain
 
-For any AI-assisted change worth tracking (see "Documentation levels"
-below), retain at minimum:
+For any meaningful AI-assisted change, retain at minimum:
 
-- The commit(s), branch, pull request, and/or issue the change belongs to.
-- A description of what changed and why, in the commit message and/or PR
-  description — this is normally sufficient for routine changes and does not
-  need a separate record.
-- For significant or scientific work (defined below), a filled copy of
-  [the provenance record template](provenance-record.md) under
-  `docs/provenance-records/`.
+- The associated Git commit, pull request, or issue.
+- A description of what changed and why.
+- The AI agent and model used, when known.
+- The verification performed and any known limitations.
 
-Do not retain full agent chat transcripts, raw tool-call logs, or API
-request/response bodies in the repository; they are large, may contain
-sensitive context, and are not a substitute for a reviewable summary.
+For routine changes, a commit message or pull request description is sufficient. For significant or reproducibility-sensitive work, create a dedicated provenance record.
 
 ## Source-code lineage
 
